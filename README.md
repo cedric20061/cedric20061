@@ -1,18 +1,5 @@
 
-# 🌟 Hello, I’m Cédric
-
-<div align="center">
-  <h3>🚀 Engineering Student & Backend-Oriented Software Developer</h3>
-</div>
-
-I am an **engineering student** with a strong focus on **software engineering** and **backend development**.
-While I am comfortable working across the full stack, my primary interest lies in **designing robust APIs**, **building scalable systems**, and **writing clean, maintainable code**.
-
-I enjoy turning ideas into **real-world applications**, from full-stack web platforms to automation tools and low-level software components.
-
----
-
-## 👨‍💻 About Me
+# 👨‍💻 About Me
 
 * 🎓 Engineering student specializing in **software development**, **systems**, and **digital technologies**
 * 🧱 Backend-first mindset with solid **full-stack experience**
@@ -20,16 +7,6 @@ I enjoy turning ideas into **real-world applications**, from full-stack web plat
 * ⚙️ Strong interest in **automation**, **tooling**, and **DevOps fundamentals**
 * 🧠 Focused on **clean architecture**, **scalability**, and **long-term maintainability**
 
----
-
-## 🧩 What I Like Working On
-
-* Designing and implementing **RESTful APIs**
-* Structuring backend applications for **clarity and scalability**
-* Authentication & authorization flows (**JWT-based systems**)
-* Automating repetitive tasks and developer workflows
-* Deploying and maintaining applications in production environments
-* Learning new technologies through hands-on projects
 
 ---
 
