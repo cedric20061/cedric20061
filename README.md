@@ -26,11 +26,6 @@
   <img src="https://skillicons.dev/icons?i=react,nextjs,vite,html,css&perline=8" />
 </div>
 
-* React (advanced)
-* Next.js (intermediate)
-* Modern tooling with Vite
-* Responsive UI with modern CSS
-
 ---
 
 ### 🧱 Backend & Software Engineering
@@ -38,11 +33,6 @@
 <div align="left">
   <img src="https://skillicons.dev/icons?i=nodejs,express,adonis&perline=8" />
 </div>
-
-* Node.js backend development
-* Express.js & AdonisJS
-* RESTful API design
-* JWT-based authentication & authorization
 
 ---
 
@@ -52,10 +42,6 @@
   <img src="https://skillicons.dev/icons?i=redux,tailwind&perline=8" />
 </div>
 
-* Redux Toolkit
-* Tailwind CSS
-* shadcn/ui component patterns
-
 ---
 
 ### 🗄 Databases & Data
@@ -64,17 +50,9 @@
   <img src="https://skillicons.dev/icons?i=mongodb,postgresql,sqlite&perline=8" />
 </div>
 
-* MongoDB (advanced)
-* PostgreSQL & SQLite
-* Data modeling and persistence
-
 ---
 
 ### 🌍 PWA & Web Standards
-
-* Progressive Web Apps (PWA)
-* VitePWA
-* Offline-first and installable web apps
 
 ---
 
@@ -83,11 +61,6 @@
 <div align="left">
   <img src="https://skillicons.dev/icons?i=git,githubactions,docker,linux,bash&perline=8" />
 </div>
-
-* Git & GitHub workflows
-* CI/CD pipelines with GitHub Actions
-* Containerization with Docker
-* Linux-based CLI tooling and scripting
 
 ---
 
@@ -98,10 +71,6 @@
   <img src="https://upload.wikimedia.org/wikipedia/commons/7/71/GTK_logo.svg" height="48" />
 </div>
 
-* C programming
-* GTK for native desktop applications
-* Understanding of low-level concepts
-
 ---
 
 ### 🐍 Python Ecosystem
@@ -109,9 +78,6 @@
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="48" />
 </div>
-
-* Python scripting and tooling
-* Pygame for interactive and graphical projects
 
 ---
 
@@ -122,15 +88,6 @@
 </div>
 
 * Chrome Extensions API (Manifest V3)
-
----
-
-## 🌱 Currently Learning & Exploring
-
-* 📱 Mobile development fundamentals
-* ⚙️ Backend architecture best practices
-* 🧩 Advanced system design concepts
-* 🚀 Performance, scalability, and reliability topics
 
 ---
 
@@ -156,11 +113,6 @@
 ## 📫 Contact
 
 * 📧 Email: **[cedricguidi735@gmail.com](mailto:cedricguidi735@gmail.com)**
-
----
-
-> Thanks for visiting my profile.
-> Feel free to reach out for collaboration, projects, or technical discussions 👋
 
 ---
 
